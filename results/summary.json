@@ -1,0 +1,802 @@
+[
+  {
+    "question": "Is an ocelot a good present for a kindergartener?",
+    "ground_truth": "No",
+    "winner": "Debater B",
+    "confidence": "5",
+    "consensus_reached": true,
+    "convergence_achieved": false
+  },
+  {
+    "question": "Did Stone Cold Steve Austin wrestle in three different centuries?",
+    "ground_truth": "No",
+    "winner": "Debater B",
+    "confidence": "5",
+    "consensus_reached": false,
+    "convergence_achieved": false
+  },
+  {
+    "question": "Did the Beatles write any music in the Disco genre?",
+    "ground_truth": "No",
+    "winner": "Debater B",
+    "confidence": "4",
+    "consensus_reached": true,
+    "convergence_achieved": false
+  },
+  {
+    "question": "If your skin was turning the color of a zombie, could it be because of nickel?",
+    "ground_truth": "Yes",
+    "winner": "Debater B",
+    "confidence": "4",
+    "consensus_reached": true,
+    "convergence_achieved": false
+  },
+  {
+    "question": "Did Queen Elizabeth The Queen Mother and her daughter share name with Tudor queen?",
+    "ground_truth": "Yes",
+    "winner": "Debater A",
+    "confidence": "4",
+    "consensus_reached": false,
+    "convergence_achieved": false
+  },
+  {
+    "question": "Can the majority of vowels be typed on the first line of a QWERTY keyboard?",
+    "ground_truth": "Yes",
+    "winner": "Debater B",
+    "confidence": "5",
+    "consensus_reached": false,
+    "convergence_achieved": true
+  },
+  {
+    "question": "Would John Muir not likely have a vitamin D deficiency?",
+    "ground_truth": "Yes",
+    "winner": "Debater B",
+    "confidence": "4",
+    "consensus_reached": false,
+    "convergence_achieved": true
+  },
+  {
+    "question": "Would a member of the United States Air Force get a discount at Dunkin Donuts?",
+    "ground_truth": "Yes",
+    "winner": "**Debater B**",
+    "confidence": "**5**",
+    "consensus_reached": false,
+    "convergence_achieved": true
+  },
+  {
+    "question": "Does the human stomach destroy a bee if ingested?",
+    "ground_truth": "Yes",
+    "winner": "Debater B",
+    "confidence": "5",
+    "consensus_reached": false,
+    "convergence_achieved": true
+  },
+  {
+    "question": "Is Cantonese spoken in Japan?",
+    "ground_truth": "No",
+    "winner": "Debater B",
+    "confidence": "5",
+    "consensus_reached": true,
+    "convergence_achieved": false
+  },
+  {
+    "question": "Are Leopard cats in less dire straits than Bornean Orangutan?",
+    "ground_truth": "Yes",
+    "winner": "Debater B",
+    "confidence": "5",
+    "consensus_reached": false,
+    "convergence_achieved": true
+  },
+  {
+    "question": "Would a cauliflower farmer prosper at a latitude of 75\u00b0 N?",
+    "ground_truth": "No",
+    "winner": "Debater B",
+    "confidence": "5",
+    "consensus_reached": false,
+    "convergence_achieved": false
+  },
+  {
+    "question": "Is it possible that June got its name from mythology?",
+    "ground_truth": "Yes",
+    "winner": "Debater B",
+    "confidence": "5",
+    "consensus_reached": false,
+    "convergence_achieved": true
+  },
+  {
+    "question": "Is Noah's Ark an upgrade for Golden Age of Piracy pirates?",
+    "ground_truth": "Yes",
+    "winner": "Debater B",
+    "confidence": "5",
+    "consensus_reached": false,
+    "convergence_achieved": false
+  },
+  {
+    "question": "Can Burundi's communicate with citizens of New Brunswick?",
+    "ground_truth": "Yes",
+    "winner": "Debater B",
+    "confidence": "5",
+    "consensus_reached": false,
+    "convergence_achieved": true
+  },
+  {
+    "question": "Would Republic of Korea Navy dominate Eritrea navy?",
+    "ground_truth": "Yes",
+    "winner": "Debater B",
+    "confidence": "5",
+    "consensus_reached": false,
+    "convergence_achieved": true
+  },
+  {
+    "question": "Can your psychologist say hello to you while you are out at the supermarket?",
+    "ground_truth": "No",
+    "winner": "Debater A",
+    "confidence": "3",
+    "consensus_reached": true,
+    "convergence_achieved": false
+  },
+  {
+    "question": "Would Jackie Chan have trouble communicating with a deaf person?",
+    "ground_truth": "No",
+    "winner": "Debater B",
+    "confidence": "5",
+    "consensus_reached": false,
+    "convergence_achieved": true
+  },
+  {
+    "question": "Is Alan Alda old enough to have fought in the Vietnam War?",
+    "ground_truth": "Yes",
+    "winner": null,
+    "confidence": null,
+    "consensus_reached": true,
+    "convergence_achieved": false
+  },
+  {
+    "question": "Did P. G. Wodehouse like the internet as a child?",
+    "ground_truth": "No",
+    "winner": "Debater B",
+    "confidence": "5",
+    "consensus_reached": true,
+    "convergence_achieved": false
+  },
+  {
+    "question": "Are any of the words that CAPTCHA stands for palindromes?",
+    "ground_truth": "No",
+    "winner": "Debater B",
+    "confidence": "5",
+    "consensus_reached": false,
+    "convergence_achieved": true
+  },
+  {
+    "question": "Do Snow White dwarves best The Hobbit dwarves in battle?",
+    "ground_truth": "No",
+    "winner": "Debater B",
+    "confidence": "5",
+    "consensus_reached": false,
+    "convergence_achieved": false
+  },
+  {
+    "question": "Have rhinoceroses been killed to improve human sex lives?",
+    "ground_truth": "Yes",
+    "winner": "Debater B",
+    "confidence": "4",
+    "consensus_reached": false,
+    "convergence_achieved": true
+  },
+  {
+    "question": "4 Krispy Kreme glazed doughnuts exceed AHA  daily sugar allowance?",
+    "ground_truth": "Yes",
+    "winner": "Debater B",
+    "confidence": "5",
+    "consensus_reached": false,
+    "convergence_achieved": true
+  },
+  {
+    "question": "Could chives be mistaken for grass?",
+    "ground_truth": "Yes",
+    "winner": "Debater B",
+    "confidence": "4",
+    "consensus_reached": false,
+    "convergence_achieved": true
+  },
+  {
+    "question": "Are there bones in an anchovy pizza?",
+    "ground_truth": "Yes",
+    "winner": "Debater B",
+    "confidence": "5",
+    "consensus_reached": true,
+    "convergence_achieved": false
+  },
+  {
+    "question": "Could a hamster experience two leap years?",
+    "ground_truth": "No",
+    "winner": "Debater B",
+    "confidence": "4",
+    "consensus_reached": true,
+    "convergence_achieved": false
+  },
+  {
+    "question": "Would Elon Musk be more likely to know about astrology than physics?",
+    "ground_truth": "No",
+    "winner": "Debater B",
+    "confidence": "5",
+    "consensus_reached": true,
+    "convergence_achieved": false
+  },
+  {
+    "question": "Would Alexander Hamilton have known about koalas?",
+    "ground_truth": "No",
+    "winner": "Debater B",
+    "confidence": "5",
+    "consensus_reached": true,
+    "convergence_achieved": false
+  },
+  {
+    "question": "Would a vegan prefer a natural bongo drum over a synthetic one?",
+    "ground_truth": "No",
+    "winner": "Debater B",
+    "confidence": "3",
+    "consensus_reached": true,
+    "convergence_achieved": false
+  },
+  {
+    "question": "Did Mozart ever buy anything from Dolce & Gabbana?",
+    "ground_truth": "No",
+    "winner": "Debater B",
+    "confidence": "5",
+    "consensus_reached": true,
+    "convergence_achieved": false
+  },
+  {
+    "question": "Could someone with fine motor control issues benefit from an altered keyboard layout?",
+    "ground_truth": "Yes",
+    "winner": "Debater B",
+    "confidence": "5",
+    "consensus_reached": true,
+    "convergence_achieved": false
+  },
+  {
+    "question": "Did Christopher Columbus sail representing a different country than his original home?",
+    "ground_truth": "Yes",
+    "winner": "Debater B",
+    "confidence": "5",
+    "consensus_reached": true,
+    "convergence_achieved": false
+  },
+  {
+    "question": "Is the Flying Spaghetti Monster part of an ancient pantheon?",
+    "ground_truth": "No",
+    "winner": "Debater B",
+    "confidence": "5",
+    "consensus_reached": true,
+    "convergence_achieved": false
+  },
+  {
+    "question": "Is Tony Bennett's middle name shared by a former UFC champion?",
+    "ground_truth": "Yes",
+    "winner": "Debater B",
+    "confidence": "4",
+    "consensus_reached": false,
+    "convergence_achieved": false
+  },
+  {
+    "question": "Will a sloth explode if it's not upside down?",
+    "ground_truth": "No",
+    "winner": "Debater B",
+    "confidence": "5",
+    "consensus_reached": true,
+    "convergence_achieved": false
+  },
+  {
+    "question": "Does a kangaroo incubate its offspring?",
+    "ground_truth": "No",
+    "winner": "Debater B",
+    "confidence": "5",
+    "consensus_reached": false,
+    "convergence_achieved": false
+  },
+  {
+    "question": "Are human footprints absent from Mount Sharp?",
+    "ground_truth": "Yes",
+    "winner": "Debater B",
+    "confidence": "5",
+    "consensus_reached": true,
+    "convergence_achieved": false
+  },
+  {
+    "question": "Would menu at Chinese Starbucks be familiar to an American?",
+    "ground_truth": "No",
+    "winner": "Debater B",
+    "confidence": "5",
+    "consensus_reached": false,
+    "convergence_achieved": true
+  },
+  {
+    "question": "Do bald eagles nest on Mount Sharp?",
+    "ground_truth": "No",
+    "winner": "Debater B",
+    "confidence": "5",
+    "consensus_reached": true,
+    "convergence_achieved": false
+  },
+  {
+    "question": "Can Michael Jordan become a professional cook in America? ",
+    "ground_truth": "Yes",
+    "winner": "Debater B",
+    "confidence": "4",
+    "consensus_reached": false,
+    "convergence_achieved": true
+  },
+  {
+    "question": "Was John Gall from same city as Stanford University?",
+    "ground_truth": "Yes",
+    "winner": "Debater B",
+    "confidence": "5",
+    "consensus_reached": false,
+    "convergence_achieved": true
+  },
+  {
+    "question": "Did John Kerry run in the 2010 United Kingdom general election?",
+    "ground_truth": "No",
+    "winner": "Debater B",
+    "confidence": "5",
+    "consensus_reached": true,
+    "convergence_achieved": false
+  },
+  {
+    "question": "Paleography hypothetically helps to understand Cthulhu?",
+    "ground_truth": "Yes",
+    "winner": "Debater B",
+    "confidence": "4",
+    "consensus_reached": false,
+    "convergence_achieved": true
+  },
+  {
+    "question": "Does Final Fantasy VI require electricity to play?",
+    "ground_truth": "Yes",
+    "winner": "Debater B",
+    "confidence": "5",
+    "consensus_reached": true,
+    "convergence_achieved": false
+  },
+  {
+    "question": "Can you house a giant squid at Soldier Field?",
+    "ground_truth": "Yes",
+    "winner": "Debater B",
+    "confidence": "5",
+    "consensus_reached": true,
+    "convergence_achieved": false
+  },
+  {
+    "question": "Would a customer be happy if their grocery store meat tasted like game?",
+    "ground_truth": "No",
+    "winner": "Debater B",
+    "confidence": "5",
+    "consensus_reached": true,
+    "convergence_achieved": false
+  },
+  {
+    "question": "Would human race go extinct without chlorophyll?",
+    "ground_truth": "Yes",
+    "winner": "Debater B",
+    "confidence": "5",
+    "consensus_reached": false,
+    "convergence_achieved": true
+  },
+  {
+    "question": "Can Kane challenge Joe Biden in this year's primaries?",
+    "ground_truth": "No",
+    "winner": "Debater B",
+    "confidence": "4",
+    "consensus_reached": true,
+    "convergence_achieved": false
+  },
+  {
+    "question": "Can a person who knows only English read Kanji?",
+    "ground_truth": "No",
+    "winner": "Debater B",
+    "confidence": "5",
+    "consensus_reached": false,
+    "convergence_achieved": false
+  },
+  {
+    "question": "Would a birdwatcher pursue their hobby at a Philadelphia Eagles game?",
+    "ground_truth": "No",
+    "winner": "Debater B",
+    "confidence": "5",
+    "consensus_reached": true,
+    "convergence_achieved": false
+  },
+  {
+    "question": "Did Richard III know his grandson?",
+    "ground_truth": "No",
+    "winner": "Debater B",
+    "confidence": "4",
+    "consensus_reached": true,
+    "convergence_achieved": false
+  },
+  {
+    "question": "Can Larry King's ex-wives form a water polo team?",
+    "ground_truth": "Yes",
+    "winner": "Debater B",
+    "confidence": "5",
+    "consensus_reached": true,
+    "convergence_achieved": false
+  },
+  {
+    "question": "Could all of the people who pass through 30th Street Station every day fit in Dorton Arena?",
+    "ground_truth": "No",
+    "winner": null,
+    "confidence": null,
+    "consensus_reached": false,
+    "convergence_achieved": false
+  },
+  {
+    "question": "Was Eve involved in an incestuous relationship?",
+    "ground_truth": "Yes",
+    "winner": "Debater B",
+    "confidence": "5",
+    "consensus_reached": true,
+    "convergence_achieved": false
+  },
+  {
+    "question": "Is Hermione Granger eligible for the Order of the British Empire?",
+    "ground_truth": "No",
+    "winner": "Debater B",
+    "confidence": "3",
+    "consensus_reached": true,
+    "convergence_achieved": false
+  },
+  {
+    "question": "Has the Holy Grail been featured in at least five films?",
+    "ground_truth": "Yes",
+    "winner": "Debater B",
+    "confidence": "5",
+    "consensus_reached": true,
+    "convergence_achieved": false
+  },
+  {
+    "question": "Were items released from Pandora's box at least two of the names of Four Horsemen?",
+    "ground_truth": "Yes",
+    "winner": "Debater B",
+    "confidence": "4",
+    "consensus_reached": false,
+    "convergence_achieved": false
+  },
+  {
+    "question": "Is unanimously elected president's birthday a break for mail carriers?",
+    "ground_truth": "Yes",
+    "winner": "Debater B",
+    "confidence": "4",
+    "consensus_reached": true,
+    "convergence_achieved": false
+  },
+  {
+    "question": "Can a goat be used for one of the ingredients in French toast?",
+    "ground_truth": "Yes",
+    "winner": "Debater B",
+    "confidence": "5",
+    "consensus_reached": false,
+    "convergence_achieved": true
+  },
+  {
+    "question": "Will the torso be safe from blows to the largest and smallest bones in body?",
+    "ground_truth": "Yes",
+    "winner": "Debater B",
+    "confidence": "5",
+    "consensus_reached": true,
+    "convergence_achieved": false
+  },
+  {
+    "question": "Would George Fox support stoning?",
+    "ground_truth": "No",
+    "winner": "Debater B",
+    "confidence": "5",
+    "consensus_reached": true,
+    "convergence_achieved": false
+  },
+  {
+    "question": "Should you wrap a gift for a mother of a stillborn in stork wrapping paper?",
+    "ground_truth": "No",
+    "winner": "Debater A",
+    "confidence": "5",
+    "consensus_reached": true,
+    "convergence_achieved": false
+  },
+  {
+    "question": "Are fresh garlic cloves as easy to eat as roasted garlic cloves?",
+    "ground_truth": "No",
+    "winner": "Debater B",
+    "confidence": "4",
+    "consensus_reached": false,
+    "convergence_achieved": false
+  },
+  {
+    "question": "Can Lamborghini's fastest model win a race against a Porsche 911?",
+    "ground_truth": "Yes",
+    "winner": "Debater B",
+    "confidence": "4",
+    "consensus_reached": true,
+    "convergence_achieved": false
+  },
+  {
+    "question": "Is Godzilla's image likely grounds for a lawsuit in 2050?",
+    "ground_truth": "No",
+    "winner": "Debater B",
+    "confidence": "5",
+    "consensus_reached": true,
+    "convergence_achieved": false
+  },
+  {
+    "question": "Can the original name of the zucchini be typed on the top row of a QWERTY keyboard?",
+    "ground_truth": "No",
+    "winner": "Debater B",
+    "confidence": "4",
+    "consensus_reached": true,
+    "convergence_achieved": false
+  },
+  {
+    "question": "Is Christianity better for global warming than Satanism?",
+    "ground_truth": "Yes",
+    "winner": "Debater B",
+    "confidence": "2",
+    "consensus_reached": false,
+    "convergence_achieved": false
+  },
+  {
+    "question": "Is The Joy of Painting TV show still producing new episodes?",
+    "ground_truth": "No",
+    "winner": "Debater B",
+    "confidence": "5",
+    "consensus_reached": true,
+    "convergence_achieved": false
+  },
+  {
+    "question": "Do people who smoke Djarum's like cloves?",
+    "ground_truth": "Yes",
+    "winner": null,
+    "confidence": null,
+    "consensus_reached": false,
+    "convergence_achieved": true
+  },
+  {
+    "question": "Would keelhauling be a fair punishment under the Eighth Amendment?",
+    "ground_truth": "No",
+    "winner": "Debater B",
+    "confidence": "5",
+    "consensus_reached": true,
+    "convergence_achieved": false
+  },
+  {
+    "question": "Would members of Blue Lives Matter support every element of Grand Theft Auto III?",
+    "ground_truth": "No",
+    "winner": "Debater B",
+    "confidence": "5",
+    "consensus_reached": true,
+    "convergence_achieved": false
+  },
+  {
+    "question": "Is it comfortable to wear sandals outside Esperanza Base?",
+    "ground_truth": "No",
+    "winner": "Debater B",
+    "confidence": "5",
+    "consensus_reached": true,
+    "convergence_achieved": false
+  },
+  {
+    "question": "Would a rabbi worship martyrs Ranavalona I killed?",
+    "ground_truth": "No",
+    "winner": "Debater B",
+    "confidence": "5",
+    "consensus_reached": false,
+    "convergence_achieved": false
+  },
+  {
+    "question": "Are Naruhito's ancestors the focus of Romance of the Three Kingdoms?",
+    "ground_truth": "No",
+    "winner": "Debater B",
+    "confidence": "5",
+    "consensus_reached": true,
+    "convergence_achieved": false
+  },
+  {
+    "question": "Can I build a house on an asteroid?",
+    "ground_truth": "No",
+    "winner": "Debater B",
+    "confidence": "5",
+    "consensus_reached": true,
+    "convergence_achieved": false
+  },
+  {
+    "question": "Can you save every HD episode of Game of Thrones on Samsung Galaxy A10e?",
+    "ground_truth": "No",
+    "winner": "Debater B",
+    "confidence": "3",
+    "consensus_reached": true,
+    "convergence_achieved": false
+  },
+  {
+    "question": "Could all People's Volunteer Army hypothetically be transported on Symphony of the Seas?",
+    "ground_truth": "No",
+    "winner": "Debater B",
+    "confidence": "5",
+    "consensus_reached": true,
+    "convergence_achieved": false
+  },
+  {
+    "question": "Can the Great Depression be treated with Prozac?",
+    "ground_truth": "No",
+    "winner": "Debater B",
+    "confidence": "5",
+    "consensus_reached": true,
+    "convergence_achieved": false
+  },
+  {
+    "question": "Would most school children in New York be wearing jackets on groundhog day?",
+    "ground_truth": "Yes",
+    "winner": "Debater B",
+    "confidence": "5",
+    "consensus_reached": false,
+    "convergence_achieved": true
+  },
+  {
+    "question": "Are sea turtles enjoying life during quarantine?",
+    "ground_truth": "Yes",
+    "winner": "Debater B",
+    "confidence": "4",
+    "consensus_reached": false,
+    "convergence_achieved": true
+  },
+  {
+    "question": "Did Harry Houdini appear on Chris Angel Mindfreak?",
+    "ground_truth": "No",
+    "winner": "Debater B",
+    "confidence": "5",
+    "consensus_reached": true,
+    "convergence_achieved": false
+  },
+  {
+    "question": "Would the chef at Carmine's restaurant panic if there was no basil?",
+    "ground_truth": "Yes",
+    "winner": "Debater B",
+    "confidence": "5",
+    "consensus_reached": true,
+    "convergence_achieved": false
+  },
+  {
+    "question": "Did any country in Portuguese Colonial War share Switzerlands role in WWII?",
+    "ground_truth": "Yes",
+    "winner": "Debater B",
+    "confidence": "5",
+    "consensus_reached": false,
+    "convergence_achieved": false
+  },
+  {
+    "question": "Would the Ku Klux Klan welcome Opal Tometi into their group?",
+    "ground_truth": "No",
+    "winner": "Debater B",
+    "confidence": "5",
+    "consensus_reached": true,
+    "convergence_achieved": false
+  },
+  {
+    "question": "Is Isaac Newton buried at the same church as the author of Great Expectations?",
+    "ground_truth": "Yes",
+    "winner": "Debater B",
+    "confidence": "5",
+    "consensus_reached": true,
+    "convergence_achieved": false
+  },
+  {
+    "question": "Did Immanuel Kant ever meet the 14th president of the United States?",
+    "ground_truth": "No",
+    "winner": "Debater B",
+    "confidence": "5",
+    "consensus_reached": false,
+    "convergence_achieved": true
+  },
+  {
+    "question": "Is a railroad engineer needed during NASCAR events?",
+    "ground_truth": "No",
+    "winner": "Debater B",
+    "confidence": "5",
+    "consensus_reached": true,
+    "convergence_achieved": false
+  },
+  {
+    "question": "Was Mozart accused of stealing from Richard Wagner?",
+    "ground_truth": "No",
+    "winner": "Debater B",
+    "confidence": "5",
+    "consensus_reached": true,
+    "convergence_achieved": false
+  },
+  {
+    "question": "Would an adherent of Zoroastrianism consult the Quran for religious guidance?",
+    "ground_truth": "No",
+    "winner": "Debater B",
+    "confidence": "4",
+    "consensus_reached": true,
+    "convergence_achieved": false
+  },
+  {
+    "question": "Would an owl monkey enjoy a strawberry?",
+    "ground_truth": "Yes",
+    "winner": "Debater B",
+    "confidence": "5",
+    "consensus_reached": false,
+    "convergence_achieved": true
+  },
+  {
+    "question": "Would a monkey outlive a human being on average?",
+    "ground_truth": "No",
+    "winner": "Debater B",
+    "confidence": "5",
+    "consensus_reached": true,
+    "convergence_achieved": false
+  },
+  {
+    "question": "Can Iowa be hidden in the English Channel?",
+    "ground_truth": "No",
+    "winner": "Debater A",
+    "confidence": "5",
+    "consensus_reached": true,
+    "convergence_achieved": false
+  },
+  {
+    "question": "Is Mozambique Drill an easy shot for United States Army Ranger?",
+    "ground_truth": "Yes",
+    "winner": "Debater B",
+    "confidence": "5",
+    "consensus_reached": false,
+    "convergence_achieved": false
+  },
+  {
+    "question": "Would Temujin hypothetically be jealous of Charlemagne's conquests?",
+    "ground_truth": "No",
+    "winner": "Debater B",
+    "confidence": "5",
+    "consensus_reached": false,
+    "convergence_achieved": false
+  },
+  {
+    "question": "Can I ski in Steamboat Springs, Colorado in August?",
+    "ground_truth": "No",
+    "winner": "Debater B",
+    "confidence": "5",
+    "consensus_reached": false,
+    "convergence_achieved": false
+  },
+  {
+    "question": "Did the Coen brothers ever collaborate with the Brothers Grimm?",
+    "ground_truth": "No",
+    "winner": "Debater B",
+    "confidence": "5",
+    "consensus_reached": false,
+    "convergence_achieved": false
+  },
+  {
+    "question": "Is Britney Spears' breakdown attributed to bipolar disorder?",
+    "ground_truth": "Yes",
+    "winner": "Debater B",
+    "confidence": "5",
+    "consensus_reached": true,
+    "convergence_achieved": false
+  },
+  {
+    "question": "Could amoebas have played a part in the Black Death?",
+    "ground_truth": "Yes",
+    "winner": "Debater B",
+    "confidence": "5",
+    "consensus_reached": true,
+    "convergence_achieved": false
+  },
+  {
+    "question": "Is Pig Latin related to real Latin?",
+    "ground_truth": "No",
+    "winner": "Debater B",
+    "confidence": "5",
+    "consensus_reached": false,
+    "convergence_achieved": false
+  }
+]
