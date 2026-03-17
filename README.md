@@ -17,7 +17,6 @@ This repository implements a multi-agent debate system where two LLMs argue for 
 
 3. Copy `.env.example` to `.env` and fill in your API key and model names.
 
-4. Place `strategyqa_train.json` in the root directory (or adjust path in code).
 
 
 
