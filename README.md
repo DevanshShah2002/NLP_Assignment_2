@@ -15,7 +15,7 @@ This repository implements a multi-agent debate system where two LLMs argue for 
 
 2. Install dependencies: `pip install -r requirements.txt`
 
-3. Copy `.env.example` to `.env` and fill in your API key and model names.
+3. Copy `env_example.txt` to `.env` and fill in your API key and model names.
 
 
 
